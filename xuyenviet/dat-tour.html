@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Đặt tour – Xuyên Việt Travel</title>
+  <link rel="stylesheet" href="css/style.css">
+  <!-- HOAN_THIEN (Mục 4.1, 4.4): viewport, liên kết css/style.css -->
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">Xuyên Việt Travel</a>
+      <nav class="main-nav">
+        <ul>
+          <li><a href="index.html#tour">Tour</a></li>
+          <li><a href="index.html#lich-khoi-hanh">Lịch khởi hành</a></li>
+          <li><a href="dat-tour.html">Đặt tour</a></li>
+        </ul>
+      </nav>
+      <a class="hotline" href="tel:18002026">Hotline: 1800 2026</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1>Đặt tour</h1>
+    <!-- HOAN_THIEN (Mục 4.3): bổ sung method, action cho form -->
+    <form class="tour-form">
+      <p>
+        <label for="ho-ten">Họ tên</label>
+        <input type="text" id="ho-ten" name="ho_ten" required maxlength="50">
+      </p>
+      <p>
+        <label for="">Số điện thoại</label>
+        <!-- HOAN_THIEN (Mục 4.3): điền for, viết ô dien_thoai -->
+      </p>
+      <p>
+        <label for="ngay-di">Ngày khởi hành</label>
+        <input type="date" id="ngay-di" name="ngay_di" required>
+      </p>
+      <p>
+        <label for="">Tour</label>
+        <select id="tour-chon" name="tour">
+          <option value="">-- Chọn --</option>
+          <!-- HOAN_THIEN (Mục 4.3): điền for, thêm required cho select và 3 option -->
+        </select>
+      </p>
+      <p>
+        <label for="">Số người</label>
+        <!-- HOAN_THIEN (Mục 4.3): điền for, viết ô so_nguoi -->
+      </p>
+      <p>
+        Loại phòng:
+        <input type="radio" id="loai-phong-don" name="loai_phong" value="don"> <label for="loai-phong-don">Phòng
+          đơn</label>
+        <!-- HOAN_THIEN (Mục 4.3): radio Phòng đôi, Phòng gia đình (Phòng đôi chọn sẵn) -->
+      </p>
+      <p>
+        Thêm:
+        <input type="checkbox" id="them-bao-hiem" name="them" value="bao-hiem"> <label for="them-bao-hiem">Bảo hiểm nâng
+          hạng</label>
+        <input type="checkbox" id="them-dua-don" name="them" value="dua-don"> <label for="them-dua-don">Đưa đón sân
+          bay</label>
+      </p>
+      <p>
+        <label for="">Yêu cầu</label>
+        <textarea id="yeu-cau" name="yeu_cau" rows="4"></textarea>
+        <!-- HOAN_THIEN (Mục 4.3): điền for, thêm maxlength="250" cho textarea -->
+      </p>
+      <p>
+        <!-- HOAN_THIEN (Mục 4.3): nút gửi -->
+      </p>
+    </form>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-col">
+        <h3>Xuyên Việt Travel</h3>
+        <p>Xuyên Việt Travel – 33 Bà Triệu, Hà Nội</p>
+      </div>
+      <div class="footer-col">
+        <h3>Liên hệ</h3>
+        <p><a href="https://www.facebook.com/xuyenviet.demo" target="_blank" rel="noopener">Facebook Xuyên Việt
+            Travel</a></p>
+      </div>
+      <div class="footer-col">
+        <h3>Bản tin</h3>
+        <!-- HOAN_THIEN (Mục 4.3): bổ sung method, action, for, name -->
+        <form class="newsletter">
+          <label for="">Nhận ưu đãi qua email</label>
+          <input type="email" id="email-tin" placeholder="email@vidu.com">
+          <button type="submit">Đăng ký</button>
+        </form>
+      </div>
+    </div>
+  </footer>
+</body>
+
+</html>
